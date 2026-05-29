@@ -1,0 +1,130 @@
+{
+    "incidentName": "RACES - TRAVIS County",
+    "dateTimePrepared": {
+        "date": "12/18/2025",
+        "time": "0800"
+    },
+    "operationalPeriod": {
+        "dateFrom": "01/01/2026",
+        "dateTo": "12/31/2026",
+        "timeFrom": "0000",
+        "timeTo": "2359"
+    },
+    "radioChannels": [
+        {
+            "zone": "1",
+            "channelNumber": "1",
+            "function": "Primary Voice",
+            "channelName": "V1TRAV",
+            "assignment": "Travis primary",
+            "rxFreq": "146.940",
+            "rxTone": "",
+            "txFreq": "146.360",
+            "txTone": "107.2",
+            "mode": "FM",
+            "remarks": ""
+        },
+        {
+            "zone": "1",
+            "channelNumber": "2",
+            "function": "Secondary Voice",
+            "channelName": "U1TRAV",
+            "assignment": "Travis secondary",
+            "rxFreq": "444.100",
+            "rxTone": "",
+            "txFreq": "444.900",
+            "txTone": "107.2",
+            "mode": "FM",
+            "remarks": "Travis backup"
+        },
+        {
+            "zone": "1",
+            "channelNumber": "3",
+            "function": "Contingency NVIS Day",
+            "channelName": "HF4D12",
+            "assignment": "District NVIS (day)",
+            "rxFreq": "7.243",
+            "rxTone": "",
+            "txFreq": "7.243",
+            "txTone": "",
+            "mode": "LSB",
+            "remarks": ""
+        },
+        {
+            "zone": "1",
+            "channelNumber": "4",
+            "function": "Contingency NVIS Night",
+            "channelName": "HF8D12",
+            "assignment": "District NVIS (night)",
+            "rxFreq": "3.873",
+            "rxTone": "",
+            "txFreq": "3.873",
+            "txTone": "",
+            "mode": "LSB",
+            "remarks": ""
+        },
+        {
+            "zone": "1",
+            "channelNumber": "5",
+            "function": "Emergency",
+            "channelName": "HFETXR",
+            "assignment": "Logistics Section",
+            "rxFreq": "14.300",
+            "rxTone": "",
+            "txFreq": "14.300",
+            "txTone": "",
+            "mode": "USB",
+            "remarks": "Statewide / long-haul"
+        },
+        {
+            "zone": "1",
+            "channelNumber": "6",
+            "function": "VARA HF DAY",
+            "channelName": "VARD12D",
+            "assignment": "",
+            "rxFreq": "123.123",
+            "rxTone": "",
+            "txFreq": "123.123",
+            "txTone": "",
+            "mode": "VARA",
+            "remarks": "P2P VARA HF / Winlink (day)"
+        },
+        {
+            "zone": "1",
+            "channelNumber": "7",
+            "function": "VARA HF NIGHT",
+            "channelName": "VARD12N",
+            "assignment": "",
+            "rxFreq": "123.123",
+            "rxTone": "",
+            "txFreq": "123.123",
+            "txTone": "",
+            "mode": "VARA",
+            "remarks": "P2P VARA HF / Winlink (night)"
+        },
+        {
+            "zone": "1",
+            "channelNumber": "8",
+            "function": "",
+            "channelName": "K5SOC",
+            "assignment": "",
+            "rxFreq": "123.123",
+            "rxTone": "",
+            "txFreq": "123.123",
+            "txTone": "",
+            "mode": "VARA",
+            "remarks": "P2P State EOC link"
+        }
+    ],
+    "specialInstructions": "1. ICS-205 is authoritative; use only assigned channels and modes.\n2. No self-deployment; assignments require RRO, DRO, or NCS authorization.\n3. Follow Net Control and maintain proper net discipline.\n4. Plain language only; no Q-codes, 10-codes, or jargon.\n5. Emergency and priority traffic takes precedence.\n6. Calling frequencies are for hailing only; move to assigned channels.",
+    "preparedBy": {
+        "name": "Chris Kacerguis",
+        "position": "DRO 12 / AUXCOMM",
+        "dateTime": "12/18/2025 0800"
+    },
+    "approvedBy": {
+        "name": "Rex Schuller (K8REX)",
+        "position": "Travis CLO",
+        "dateTime": "12/18/2025 0815"
+    }
+}
